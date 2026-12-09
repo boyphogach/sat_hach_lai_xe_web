@@ -1,0 +1,27 @@
+# Ghi công
+
+- 2014 Toyota Corolla E180 EU (with interior), tác giả Armored Wave (https://sketchfab.com/armoredwave), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/2014-toyota-corolla-e180-eu-with-interior-36f95efb0585464cae43a25a3b3392e8
+- Momo Steering Wheel, tác giả st.Angelo (https://sketchfab.com/st.angelo), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/momo-steering-wheel-64fbcccf077e49a298679d6119508682
+- Realistic Palm Tree 2 Free, tác giả Next Spring (https://sketchfab.com/NextSpring), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/realistic-palm-tree-2-free-d05c8ffb6ec64a7184c4b673e21f7224
+- Realistic Tree 2 Free, tác giả Next Spring (https://sketchfab.com/NextSpring), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/realistic-tree-2-free-2cd58e603ae542c78dd9cada46496921
+- Cypress tree, tác giả ElectroNick (https://sketchfab.com/ElectroNick), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/cypress-tree-249d8cb553a8469e9d645713f8e96ed1
+- Lilac bush pack (12 vars, LODs, game ready), tác giả LOLIPOP (https://sketchfab.com/lolipop_1707), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/lilac-bush-pack-12-vars-lods-game-ready-10312697ec994fc99355cb94f1963a2e
+- Streetlamp - 2048px², tác giả Mark Peters (https://sketchfab.com/mark-peters), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/streetlamp-2048px2-48a5128399554f42b3dd5ffef5121d50
+- Traffic Lights [Street Assets Vol. 02], tác giả Alt (https://sketchfab.com/whisper.alt), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/traffic-lights-street-assets-vol-02-ab3efdd259a54d4aba5f878eacbe3f20
+- Level Crossing Barrier (Indonesia), tác giả bandengpresto (https://sketchfab.com/softfishy), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/level-crossing-barrier-indonesia-b3c49050bdf4472281d653b4f4de010c
+- Stop Sign (weathered), tác giả bgrondeau (https://sketchfab.com/bgrondeau), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/stop-sign-weathered-62d9ac97568541c1839a3bdd26b73034
+- Road signs pack, tác giả robiworks (https://sketchfab.com/robiworks), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/road-signs-pack-7fac2b1b6c5746daa4ac773441c45180
+- Barrier & Traffic Cone Pack, tác giả Sabri Ayeş (https://sketchfab.com/sabriayes), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/barrier-traffic-cone-pack-23c4dfca76a24bf0b21894847867af2a
+- Macchiato Mansion, tác giả Dreaming Dogg (https://sketchfab.com/DreamingDogg), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/macchiato-mansion-c9d13217f4cc4f098d8c221a9dbbbc27
+- Apartment building 07, tác giả gloriosa (https://sketchfab.com/gloriosa), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/apartment-building-07-234942f51b8d4405a7370b56aa182e2f
+- Final House, tác giả Anton Revutsky (https://sketchfab.com/anton.revutsky), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/final-house-20ea8edb2b7043b1a98a0b6ae18684bb
+- Chung cư Bàu Cát 2 (Bau Cat 2 Apartment), tác giả Dave Love SketchFab (https://sketchfab.com/Tyler_Dave), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/chung-cu-bau-cat-2-bau-cat-2-apartment-56fed4ab37084fbfaaff6beaddf71a15
+- Security Booth / Cabina de seguridad, tác giả claudio (https://sketchfab.com/Claudio12345), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/security-booth-cabina-de-seguridad-b15e6647ee434bcea57b2d965d3a1b30
+- Ảnh bề mặt và bầu trời: Poly Haven (CC0), https://polyhaven.com
+- Giọng đọc: Piper vi_VN-vais1000-medium, dữ liệu VAIS-1000 (CC BY 4.0), https://huggingface.co/rhasspy/piper-voices
+- Âm thanh (Freesound): car_idle_loop của AndrewAlexander (CC0), Car Engine Start của tbsounddesigns (CC0), Hand Brake của mhtaylor67 (CC0), Handbrake của ninebilly (CC0), Gear Shift của UnplugTheFridge (CC0), Collision của qubodup (CC0)
+- Car indicator "turnsignal" của morgantj, CC BY 4.0, https://freesound.org/people/morgantj/sounds/61053/
+- "My Car Horn - Beep" của fogma, CC BY 3.0, https://freesound.org/people/fogma/sounds/26186/
+- "Car - seatbelt click" của soundmary, CC BY 4.0, https://freesound.org/people/soundmary/sounds/128192/
+- Logitech G25/G27 Pedals (no cover), tác giả Rowan Design (https://sketchfab.com/rowansreid), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/logitech-g25g27-pedals-no-cover-6b3ae68d5f71439f9e153d3ad714d6de (đã tách thành từng bàn đạp)
+- Phông chữ Barlow Condensed (The Barlow Project Authors) và Be Vietnam Pro (The Be Vietnam Pro Project Authors), SIL Open Font License 1.1, https://fonts.google.com
