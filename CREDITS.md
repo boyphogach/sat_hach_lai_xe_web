@@ -25,3 +25,4 @@
 - "Car - seatbelt click" của soundmary, CC BY 4.0, https://freesound.org/people/soundmary/sounds/128192/
 - Logitech G25/G27 Pedals (no cover), tác giả Rowan Design (https://sketchfab.com/rowansreid), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/logitech-g25g27-pedals-no-cover-6b3ae68d5f71439f9e153d3ad714d6de (đã tách thành từng bàn đạp)
 - Phông chữ Barlow Condensed (The Barlow Project Authors) và Be Vietnam Pro (The Be Vietnam Pro Project Authors), SIL Open Font License 1.1, https://fonts.google.com
+- Phông ký hiệu DejaVu Sans (DejaVu fonts team, dựa trên Bitstream Vera), giấy phép tự do, https://dejavu-fonts.github.io
