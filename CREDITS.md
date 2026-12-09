@@ -18,11 +18,20 @@
 - Chung cư Bàu Cát 2 (Bau Cat 2 Apartment), tác giả Dave Love SketchFab (https://sketchfab.com/Tyler_Dave), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/chung-cu-bau-cat-2-bau-cat-2-apartment-56fed4ab37084fbfaaff6beaddf71a15
 - Security Booth / Cabina de seguridad, tác giả claudio (https://sketchfab.com/Claudio12345), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/security-booth-cabina-de-seguridad-b15e6647ee434bcea57b2d965d3a1b30
 - Ảnh bề mặt và bầu trời: Poly Haven (CC0), https://polyhaven.com
+- Bầu trời theo giờ (Poly Haven, CC0): Qwantani Mid Morning (Pure Sky), Kloofendal 43d Clear (Pure Sky), Qwantani Dusk 2 (Pure Sky), Qwantani Night (Pure Sky); tác giả Greg Zaal (Kloofendal) và Greg Zaal, Jarod Guest (ba ảnh còn lại), https://polyhaven.com/hdris
+- Cỏ và nhựa đường (Poly Haven, CC0): Leafy Grass (Charlotte Baglioni), Asphalt 04 (Sergej Majboroda, Jenelle van Heerden), https://polyhaven.com/textures
 - Giọng đọc: Piper vi_VN-vais1000-medium, dữ liệu VAIS-1000 (CC BY 4.0), https://huggingface.co/rhasspy/piper-voices
 - Âm thanh (Freesound): car_idle_loop của AndrewAlexander (CC0), Car Engine Start của tbsounddesigns (CC0), Hand Brake của mhtaylor67 (CC0), Handbrake của ninebilly (CC0), Gear Shift của UnplugTheFridge (CC0), Collision của qubodup (CC0)
+- Tiếng mưa: "Rain (loopable)" của Ylmir (CC0), https://opengameart.org/content/rain-loopable (dùng mẫu số 1, không sửa)
+- Tiếng gió: "wind whoosh loop" của SketchMan3 (CC0), https://opengameart.org/content/wind-whoosh-loop (không sửa)
+- Tiếng chim hót: "Forest birds - ambient seamless loop" của Magnesus (CC0), https://freesound.org/people/Magnesus/sounds/723913/ (bản nghe thử chất lượng cao, đổi sang ogg đơn giản)
+- Tiếng gạt nước: "Windscreen Wipers #2" của guyburns (CC0), https://freesound.org/people/guyburns/sounds/474897/ (cắt 6,8 giây từ bản nghe thử chất lượng cao, tăng tốc 1,545 lần để khớp nhịp gạt)
 - Car indicator "turnsignal" của morgantj, CC BY 4.0, https://freesound.org/people/morgantj/sounds/61053/
 - "My Car Horn - Beep" của fogma, CC BY 3.0, https://freesound.org/people/fogma/sounds/26186/
 - "Car - seatbelt click" của soundmary, CC BY 4.0, https://freesound.org/people/soundmary/sounds/128192/
 - Logitech G25/G27 Pedals (no cover), tác giả Rowan Design (https://sketchfab.com/rowansreid), CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/), https://sketchfab.com/3d-models/logitech-g25g27-pedals-no-cover-6b3ae68d5f71439f9e153d3ad714d6de (đã tách thành từng bàn đạp)
 - Phông chữ Barlow Condensed (The Barlow Project Authors) và Be Vietnam Pro (The Be Vietnam Pro Project Authors), SIL Open Font License 1.1, https://fonts.google.com
 - Phông ký hiệu DejaVu Sans (DejaVu fonts team, dựa trên Bitstream Vera), giấy phép tự do, https://dejavu-fonts.github.io
+- Universal Base Characters và Universal Animation Library (Standard) của Quaternius, CC0, https://quaternius.itch.io/universal-base-characters
+- Cây, bụi, hoa, đá (Quaternius, CC0): Stylized Nature MegaKit bản Standard, https://quaternius.itch.io/stylized-nature-megakit (ảnh thu nhỏ còn 512)
+- Nhà thấp tầng, cây nhỏ (Kenney, CC0): City Kit (Suburban), https://kenney.nl/assets/city-kit-suburban
